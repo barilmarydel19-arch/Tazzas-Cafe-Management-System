@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="BACKGROUND.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CASHIER.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CREATEACC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="DASH.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LOGIN.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="My Project\CREATE_ACC.VB">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="My Project\CREA_ACC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="TimeinandOut.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
